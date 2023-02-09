@@ -42,6 +42,15 @@ structure:
   <empty>
 ```
 
+Urgency stop occured.
+
+```
+topic: /motor/urgency-stop
+direction: (Robot -> ROS)
+structure:
+  reason: int
+```
+
 Current data of the robot.
 
 ```
