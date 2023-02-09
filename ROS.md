@@ -1,1 +1,54 @@
 Robot Operating System (ROS).
+
+# Topics
+
+## Flash-McQueen
+
+### Message
+
+Set the angle of the robot in degrees.
+
+```
+topic: /robot/data/rotation/set
+direction: (ROS -> Robot)
+structure: 
+  angle: float
+```
+
+Order the robot to advance from a specific distance given in number of ticks.
+
+```
+topic: /robot/data/distance/set/ticks
+direction: (ROS -> Robot)
+structure: 
+  ticks: int
+```
+
+Order the robot to advance from a specific distance given in number of mm.
+
+```
+topic: /robot/data/distance/set/mm
+direction: (ROS -> Robot)
+structure: 
+  mm: int
+```
+
+Advertize that the robot is at the specified position.
+
+```
+topic: /robot/data/distance/reach
+direction: (Robot -> ROS)
+structure:
+  <empty>
+```
+
+Current data of the robot.
+
+```
+topic: /robot/data/all
+direction: (Robot -> ROS)
+structure:
+  x: int
+  y: int
+  angle: float
+```
