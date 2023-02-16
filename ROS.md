@@ -72,3 +72,47 @@ structure:
   y: int
   angle: float
 ```
+
+Set the PID parameters for the left wheel.
+
+```
+topic: /robot/pid/wheel/left/set
+direction: (Robot -> ROS)
+structure:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+Set the PID parameters for the right wheel.
+
+```
+topic: /robot/pid/wheel/right/set
+direction: (Robot -> ROS)
+structure:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+Set the PID parameters for the position.
+
+```
+topic: /robot/pid/position/set
+direction: (Robot -> ROS)
+structure:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+Set the PID parameters for the compensation.
+
+```
+topic: /robot/pid/angle/set
+direction: (Robot -> ROS)
+structure:
+  Kp: float
+  Ki: float
+  Kd: float
+```
