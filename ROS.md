@@ -77,7 +77,7 @@ Set the PID parameters for the left wheel.
 
 ```
 topic: /robot/pid/wheel/left/set
-direction: (Robot -> ROS)
+direction: (ROS -> Robot)
 structure:
   Kp: float
   Ki: float
@@ -88,7 +88,7 @@ Set the PID parameters for the right wheel.
 
 ```
 topic: /robot/pid/wheel/right/set
-direction: (Robot -> ROS)
+direction: (ROS -> Robot)
 structure:
   Kp: float
   Ki: float
@@ -99,7 +99,7 @@ Set the PID parameters for the position.
 
 ```
 topic: /robot/pid/position/set
-direction: (Robot -> ROS)
+direction: (ROS -> Robot)
 structure:
   Kp: float
   Ki: float
@@ -110,8 +110,58 @@ Set the PID parameters for the compensation.
 
 ```
 topic: /robot/pid/angle/set
-direction: (Robot -> ROS)
+direction: (ROS -> Robot)
 structure:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+### Services
+
+Get the PID parameters for the left wheel.
+
+```
+topic: /robot/pid/wheel/left/get
+direction: (ROS -> Robot -> ROS)
+request: <empty>
+answer:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+Get the PID parameters for the right wheel.
+
+```
+topic: /robot/pid/wheel/right/get
+direction: (ROS -> Robot -> ROS)
+request: <empty>
+answer:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+Get the PID parameters for the position.
+
+```
+topic: /robot/pid/position/get
+direction: (ROS -> Robot -> ROS)
+request: <empty>
+answer:
+  Kp: float
+  Ki: float
+  Kd: float
+```
+
+Get the PID parameters for the compensation.
+
+```
+topic: /robot/pid/angle/get
+direction: (ROS -> Robot -> ROS)
+request: <empty>
+answer:
   Kp: float
   Ki: float
   Kd: float
