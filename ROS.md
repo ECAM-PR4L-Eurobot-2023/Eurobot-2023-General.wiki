@@ -6,6 +6,17 @@ Robot Operating System (ROS).
 
 ### Message
 
+Set the displacement action.
+
+```
+topic: /robot/displacement/set
+direction: (ROS -> Robot)
+structure:
+  angle-start: float
+  angle-end: float
+  distance: float
+```
+
 Set the angle of the robot in degrees.
 
 ```
