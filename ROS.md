@@ -69,7 +69,7 @@ structure:
 Urgency stop occured.
 
 ```
-topic: /motor/urgency-stop
+topic: /robot/urgency-stop
 direction: (Robot -> ROS)
 structure:
   reason: int
