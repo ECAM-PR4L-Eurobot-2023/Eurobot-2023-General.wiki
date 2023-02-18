@@ -4,6 +4,8 @@ Robot Operating System (ROS).
 
 ## Flash-McQueen
 
+> **_NOTE:_** About the unit. For the distance, if it is not specified then the value represents ticks. For the angle, if the unit is not speecified then the value represents radians.
+
 ### Message
 
 Set the displacement action.
@@ -16,6 +18,17 @@ structure:
   angle-end: float
   distance: float
 ```
+
+Set the absolute position. Generally used at the start of the software to set its start position.
+
+```
+topic: /robot/data/position/set
+direction: (ROS -> Robot)
+structure: 
+  x: int
+  y: int
+```
+
 
 Set the angle of the robot in degrees.
 
