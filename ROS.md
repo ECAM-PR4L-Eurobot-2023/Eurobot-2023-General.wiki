@@ -11,7 +11,7 @@ Robot Operating System (ROS).
 Set the displacement action.
 
 ```
-topic: /robot/displacement/set
+topic: /robot/data/displacement/set
 direction: (ROS -> Robot)
 structure:
   angle-start: float
