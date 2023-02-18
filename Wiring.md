@@ -15,5 +15,5 @@
  * `B signal` - `GPIO 34`
 
 ### Right
- * `A signal` - `GPIO 39`
- * `B signal` - `GPIO 36`
+ * `A signal` - `GPIO 22`
+ * `B signal` - `GPIO 23`
