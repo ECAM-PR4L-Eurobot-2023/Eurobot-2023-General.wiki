@@ -179,3 +179,75 @@ answer:
   Ki: float
   Kd: float
 ```
+
+## Bat Signal
+
+### Messages
+
+Start a continuous scan.
+
+```
+topic: /batsignal/scan/start
+direction: (ROS -> Bat Signal)
+structure: <empty>
+```
+
+Stop scan.
+
+```
+topic: /batsignal/scan/stop
+direction: (ROS -> Bat Signal)
+structure: <empty>
+```
+
+Set the precision in degree.
+
+```
+topic: /batsignal/precision/set
+direction: (ROS -> Bat Signal)
+structure:
+  precision: float
+```
+
+
+Set the time interval in ms.
+
+```
+topic: /batsignal/timeinterval/set
+direction: (ROS -> Bat Signal)
+structure:
+  time_interval: float
+```
+
+Send the data of the LiDAR as a 360° view.
+
+```
+topic: /batsignal/lidar/data
+direction: (Bat Signal - =>ROS)
+structure:
+  precision: float
+  data: float[]
+```
+
+### Services
+
+Get the precision in degree.
+
+```
+topic: /batsignal/precision/get
+direction: (ROS -> Bat Signal -> ROS)
+request: <empty>
+answer:
+  precision: float
+```
+
+
+Get the time interval in ms.
+
+```
+topic: /batsignal/timeinterval/get
+direction: (ROS -> Bat Signal -> ROS)
+request: <empty>
+answer:
+  time_interval: float
+```
