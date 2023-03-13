@@ -251,3 +251,23 @@ request: <empty>
 answer:
   time_interval: float
 ```
+
+## GeneralPurpose
+
+### Messages
+
+Set the score to be displayed
+
+```
+topic: /robot/display/set
+direction: (ROS -> GeneralPurpose)
+structure: <int16>
+```
+
+Set the start plate
+
+```
+topic: /robot/startPlate/set
+direction: (GeneralPurpose -> ROS)
+structure: <int16>
+```
