@@ -271,3 +271,19 @@ topic: /robot/startPlate/set
 direction: (GeneralPurpose -> ROS)
 structure: <int16>
 ```
+
+Turn on the fan and select side to suck cherries
+
+```
+topic: /robot/fan/on
+direction: (ROS -> GeneralPurpose)
+structure: <int16>
+```
+
+Turn off the fan
+
+```
+topic: /robot/fan/off
+direction: (ROS -> GeneralPurpose)
+structure: <empty>
+```
