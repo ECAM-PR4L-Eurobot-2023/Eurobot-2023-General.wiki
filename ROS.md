@@ -210,13 +210,13 @@ structure:
 ```
 
 
-Set the time interval in ms.
+Set the rate in Hz.
 
 ```
-topic: /batsignal/timeinterval/set
+topic: /batsignal/rate/set
 direction: (ROS -> Bat Signal)
 structure:
-  time_interval: float
+  rate: float
 ```
 
 Send the data of the LiDAR as a 360° view.
@@ -242,14 +242,14 @@ answer:
 ```
 
 
-Get the time interval in ms.
+Get the rate in Hz.
 
 ```
-topic: /batsignal/timeinterval/get
+topic: /batsignal/rate/get
 direction: (ROS -> Bat Signal -> ROS)
 request: <empty>
 answer:
-  time_interval: float
+  rate: float
 ```
 
 ## GeneralPurpose
