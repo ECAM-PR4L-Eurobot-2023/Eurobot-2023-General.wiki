@@ -86,6 +86,12 @@ structure:
   angle: float
 ```
 
+```
+topic: /robot/stop
+direction: (ROS -> Robot)
+structure: <empty>
+```
+
 Set the PID parameters for the left wheel.
 
 ```
