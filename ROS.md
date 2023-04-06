@@ -278,6 +278,14 @@ direction: (GeneralPurpose -> ROS)
 structure: <int16>
 ```
 
+Send start signal
+
+```
+topic: /robot/start
+direction: (GeneralPurpose -> ROS)
+structure: <Empty>
+```
+
 Turn on the fan and select side to suck cherries
 
 ```
