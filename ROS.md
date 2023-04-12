@@ -301,3 +301,19 @@ topic: /robot/fan/off
 direction: (ROS -> GeneralPurpose)
 structure: <empty>
 ```
+
+Close cherry door
+
+```
+topic: /robot/door/close
+direction: (ROS -> GeneralPurpose)
+structure: <empty>
+```
+
+Open cherry door
+
+```
+topic: /robot/door/open
+direction: (ROS -> GeneralPurpose)
+structure: <empty>
+```
