@@ -135,6 +135,14 @@ structure:
   Ki: float
   Kd: float
 ```
+Send mouvement counter
+
+```
+topic: /robot/mouvement/done
+direction: (Robot -> ROS)
+structure:
+data: int
+```
 
 ### Services
 
@@ -185,6 +193,7 @@ answer:
   Ki: float
   Kd: float
 ```
+
 
 ## Bat Signal
 
