@@ -326,3 +326,12 @@ topic: /robot/door/open
 direction: (ROS -> GeneralPurpose)
 structure: <empty>
 ```
+
+
+Start disguising
+
+```
+topic: /robot/disguise
+direction: (ROS -> GeneralPurpose)
+structure: <empty>
+```
