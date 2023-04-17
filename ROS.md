@@ -144,6 +144,24 @@ structure:
 data: int
 ```
 
+start wiggle
+
+```
+topic: /robot/wiggle
+direction: (ROS -> Robot)
+structure: 
+  empty
+```
+
+wiggle is done
+
+```
+topic: /robot/wiggle/done
+direction: (Robot -> ROS)
+structure: 
+  empty
+```
+
 ### Services
 
 Get the PID parameters for the left wheel.
