@@ -353,3 +353,11 @@ topic: /robot/disguise
 direction: (ROS -> GeneralPurpose)
 structure: <empty>
 ```
+
+release disguise
+
+```
+topic: /robot/disguise/release
+direction: (ROS -> GeneralPurpose)
+structure: <empty>
+```
