@@ -8,6 +8,16 @@ Robot Operating System (ROS).
 
 ### Message
 
+Kill all actuators
+
+```
+topic: /end
+direction: (ROS -> Robot)
+structure:
+   Empty
+```
+
+
 Set the displacement action.
 
 ```
@@ -297,6 +307,15 @@ answer:
 ## GeneralPurpose
 
 ### Messages
+
+Kill all actuators
+
+```
+topic: /end
+direction: (ROS -> Robot)
+structure:
+   Empty
+```
 
 Set the score to be displayed
 
