@@ -162,6 +162,15 @@ structure:
   empty
 ```
 
+start crab walking
+
+```
+topic: /robot/crab
+direction: (ROS -> Robot)
+structure: 
+  empty
+```
+
 ### Services
 
 Get the PID parameters for the left wheel.
