@@ -105,3 +105,9 @@ $$
 \Delta \theta
 \end{pmatrix}
 $$
+
+# References
+
+* [Odometry Wikipedia](https://en.wikipedia.org/wiki/Odometry)
+* [Odometry gm0](https://gm0.org/en/latest/docs/software/concepts/odometry.html)
+* [Baumer ITD 01 B14](https://www.baumer.com/medias/__secure__/Baumer_ITD-01-B14_EN_20200206_DS.pdf?mediaPK=8991993266206)
