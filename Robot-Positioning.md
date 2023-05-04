@@ -106,6 +106,69 @@ $$
 \end{pmatrix}
 $$
 
+# Go to a specific position
+
+Suppose that the coordinates of the robot are:
+
+$$
+\begin{pmatrix} 
+x_0 \\ 
+y_0 \\
+\varphi
+\end{pmatrix}$$
+
+And now that you actually want go to the point $(x_1, y_1)$.
+
+![rotation-robot](https://user-images.githubusercontent.com/52978371/236349078-1a3d3482-8a2a-463d-b4e7-f447d1614078.png)
+
+You need to know what is the Eucledian distance between the robot and the destination, and the rotation that you have to do.
+
+For the distance, it is just the Eucledian distance formula between the two coordinates.
+
+$$d = \sqrt{(x_1 - x_0)^2 + (y_1 - y_0)^2}$$
+
+For the angle, we use the scalar product.
+
+![Scalar product](https://cdn1.byjus.com/wp-content/uploads/2020/09/Scalar-And-Vector-Products-.png)
+
+$$\vec{A} \cdot \vec{B} = |A||B| \cos \theta$$
+
+If we isoltate $\theta$:
+
+$$\theta = \arccos \left( \frac{\vec{A} \cdot \vec{B}}{|A||B|} \right)$$
+
+In our case, we say that:
+
+ * $\vec{A}$: Projection of the position of the robot if it goes forward
+ * $\vec{B}$: Vector the center of the robot to the destination
+
+To compute the projection of our robot, we have to define an arbitrary projection distance $P_D$.
+
+![robot-projection](https://user-images.githubusercontent.com/52978371/236349352-bbcbb797-69f2-4c41-b586-1c2cee185ba8.png)
+
+With the projection, the coordinates $(x_D, y_D)$ are given by:
+
+$$
+\begin{pmatrix}
+x_D \\
+y_D
+\end{pmatrix} = \begin{pmatrix}
+P_D * \sin \varphi \\
+P_D * \cos \varphi
+\end{pmatrix}
+$$
+
+We have all the date to compute the scalar product. If we resume:
+
+ * $P_D$: Projection distance
+ * $(x_D, y_D)$: Coordinate of the projection of our robot
+ * $\theta$: Rotation of our robot
+ * $d$: Distance between the center of our robot and the destination
+
+If we rewrite our scalar product:
+
+$$\theta = \arccos \left( \frac{(x_D - x_0) * (x_1 - x_0) + (y_D - y_0) * (y_1 - y_0)}{P_D * d} \right)$$
+
 # References
 
 * [Odometry Wikipedia](https://en.wikipedia.org/wiki/Odometry)
