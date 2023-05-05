@@ -142,32 +142,35 @@ In our case, we say that:
  * $\vec{A}$: Projection of the position of the robot if it goes forward
  * $\vec{B}$: Vector the center of the robot to the destination
 
-To compute the projection of our robot, we have to define an arbitrary projection distance $P_D$.
+To compute the projection of our robot, we have to define an arbitrary projection distance $D_P$.
 
 ![robot-projection](https://user-images.githubusercontent.com/52978371/236349352-bbcbb797-69f2-4c41-b586-1c2cee185ba8.png)
 
-With the projection, the coordinates $(x_D, y_D)$ are given by:
+With the projection, the coordinates $(x_P, y_P)$ are given by:
 
 $$
 \begin{pmatrix}
-x_D \\
-y_D
+x_P \\
+y_P
 \end{pmatrix} = \begin{pmatrix}
-P_D * \sin \varphi \\
-P_D * \cos \varphi
+D_P * \sin \varphi \\
+D_P * \cos \varphi
+\end{pmatrix} + \begin{pmatrix}
+x_0 \\
+y_0
 \end{pmatrix}
 $$
 
 We have all the date to compute the scalar product. If we resume:
 
- * $P_D$: Projection distance
- * $(x_D, y_D)$: Coordinate of the projection of our robot
+ * $D_P$: Projection distance
+ * $(x_P, y_P)$: Coordinate of the projection of our robot
  * $\theta$: Rotation of our robot
  * $d$: Distance between the center of our robot and the destination
 
 If we rewrite our scalar product:
 
-$$\theta = \arccos \left( \frac{(x_D - x_0) * (x_1 - x_0) + (y_D - y_0) * (y_1 - y_0)}{P_D * d} \right)$$
+$$\theta = \arccos \left( \frac{(D_P * \sin \varphi) * (x_1 - x_0) + (D_P * \cos \varphi) * (y_1 - y_0)}{P_D * d} \right)$$
 
 # References
 
